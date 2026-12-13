@@ -1,0 +1,2538 @@
+{
+ "version": 1,
+ "scripts": {
+  "hiragana": {
+   "name": "ひらがな",
+   "title": "Hiragana",
+   "chars": [
+    {
+     "c": "あ",
+     "romaji": "a",
+     "example": {
+      "word": "あめ",
+      "reading": "ame",
+      "meaning": "rain"
+     }
+    },
+    {
+     "c": "い",
+     "romaji": "i",
+     "example": {
+      "word": "いぬ",
+      "reading": "inu",
+      "meaning": "dog"
+     }
+    },
+    {
+     "c": "う",
+     "romaji": "u",
+     "example": {
+      "word": "うみ",
+      "reading": "umi",
+      "meaning": "sea"
+     }
+    },
+    {
+     "c": "え",
+     "romaji": "e",
+     "example": {
+      "word": "えき",
+      "reading": "eki",
+      "meaning": "train station"
+     }
+    },
+    {
+     "c": "お",
+     "romaji": "o",
+     "example": {
+      "word": "おかね",
+      "reading": "okane",
+      "meaning": "money"
+     }
+    },
+    {
+     "c": "か",
+     "romaji": "ka",
+     "example": {
+      "word": "かさ",
+      "reading": "kasa",
+      "meaning": "umbrella"
+     }
+    },
+    {
+     "c": "き",
+     "romaji": "ki",
+     "example": {
+      "word": "きつね",
+      "reading": "kitsune",
+      "meaning": "fox"
+     }
+    },
+    {
+     "c": "く",
+     "romaji": "ku",
+     "example": {
+      "word": "くるま",
+      "reading": "kuruma",
+      "meaning": "car"
+     }
+    },
+    {
+     "c": "け",
+     "romaji": "ke",
+     "example": {
+      "word": "けしごむ",
+      "reading": "keshigomu",
+      "meaning": "eraser"
+     }
+    },
+    {
+     "c": "こ",
+     "romaji": "ko",
+     "example": {
+      "word": "こども",
+      "reading": "kodomo",
+      "meaning": "child"
+     }
+    },
+    {
+     "c": "さ",
+     "romaji": "sa",
+     "example": {
+      "word": "さかな",
+      "reading": "sakana",
+      "meaning": "fish"
+     }
+    },
+    {
+     "c": "し",
+     "romaji": "shi",
+     "example": {
+      "word": "しお",
+      "reading": "shio",
+      "meaning": "salt"
+     }
+    },
+    {
+     "c": "す",
+     "romaji": "su",
+     "example": {
+      "word": "すし",
+      "reading": "sushi",
+      "meaning": "sushi"
+     }
+    },
+    {
+     "c": "せ",
+     "romaji": "se",
+     "example": {
+      "word": "せんせい",
+      "reading": "sensei",
+      "meaning": "teacher"
+     }
+    },
+    {
+     "c": "そ",
+     "romaji": "so",
+     "example": {
+      "word": "そら",
+      "reading": "sora",
+      "meaning": "sky"
+     }
+    },
+    {
+     "c": "た",
+     "romaji": "ta",
+     "example": {
+      "word": "たまご",
+      "reading": "tamago",
+      "meaning": "egg"
+     }
+    },
+    {
+     "c": "ち",
+     "romaji": "chi",
+     "example": {
+      "word": "ちず",
+      "reading": "chizu",
+      "meaning": "map"
+     }
+    },
+    {
+     "c": "つ",
+     "romaji": "tsu",
+     "example": {
+      "word": "つき",
+      "reading": "tsuki",
+      "meaning": "moon"
+     }
+    },
+    {
+     "c": "て",
+     "romaji": "te",
+     "example": {
+      "word": "て",
+      "reading": "te",
+      "meaning": "hand"
+     }
+    },
+    {
+     "c": "と",
+     "romaji": "to",
+     "example": {
+      "word": "とり",
+      "reading": "tori",
+      "meaning": "bird"
+     }
+    },
+    {
+     "c": "な",
+     "romaji": "na",
+     "example": {
+      "word": "なつ",
+      "reading": "natsu",
+      "meaning": "summer"
+     }
+    },
+    {
+     "c": "に",
+     "romaji": "ni",
+     "example": {
+      "word": "にく",
+      "reading": "niku",
+      "meaning": "meat"
+     }
+    },
+    {
+     "c": "ぬ",
+     "romaji": "nu",
+     "example": {
+      "word": "ぬいぐるみ",
+      "reading": "nuigurumi",
+      "meaning": "stuffed toy"
+     }
+    },
+    {
+     "c": "ね",
+     "romaji": "ne",
+     "example": {
+      "word": "ねこ",
+      "reading": "neko",
+      "meaning": "cat"
+     }
+    },
+    {
+     "c": "の",
+     "romaji": "no",
+     "example": {
+      "word": "のり",
+      "reading": "nori",
+      "meaning": "seaweed"
+     }
+    },
+    {
+     "c": "は",
+     "romaji": "ha",
+     "example": {
+      "word": "はな",
+      "reading": "hana",
+      "meaning": "flower"
+     }
+    },
+    {
+     "c": "ひ",
+     "romaji": "hi",
+     "example": {
+      "word": "ひと",
+      "reading": "hito",
+      "meaning": "person"
+     }
+    },
+    {
+     "c": "ふ",
+     "romaji": "fu",
+     "example": {
+      "word": "ふね",
+      "reading": "fune",
+      "meaning": "boat"
+     }
+    },
+    {
+     "c": "へ",
+     "romaji": "he",
+     "example": {
+      "word": "へや",
+      "reading": "heya",
+      "meaning": "room"
+     }
+    },
+    {
+     "c": "ほ",
+     "romaji": "ho",
+     "example": {
+      "word": "ほし",
+      "reading": "hoshi",
+      "meaning": "star"
+     }
+    },
+    {
+     "c": "ま",
+     "romaji": "ma",
+     "example": {
+      "word": "まど",
+      "reading": "mado",
+      "meaning": "window"
+     }
+    },
+    {
+     "c": "み",
+     "romaji": "mi",
+     "example": {
+      "word": "みず",
+      "reading": "mizu",
+      "meaning": "water"
+     }
+    },
+    {
+     "c": "む",
+     "romaji": "mu",
+     "example": {
+      "word": "むし",
+      "reading": "mushi",
+      "meaning": "insect"
+     }
+    },
+    {
+     "c": "め",
+     "romaji": "me",
+     "example": {
+      "word": "め",
+      "reading": "me",
+      "meaning": "eye"
+     }
+    },
+    {
+     "c": "も",
+     "romaji": "mo",
+     "example": {
+      "word": "もも",
+      "reading": "momo",
+      "meaning": "peach"
+     }
+    },
+    {
+     "c": "や",
+     "romaji": "ya",
+     "example": {
+      "word": "やま",
+      "reading": "yama",
+      "meaning": "mountain"
+     }
+    },
+    {
+     "c": "ゆ",
+     "romaji": "yu",
+     "example": {
+      "word": "ゆき",
+      "reading": "yuki",
+      "meaning": "snow"
+     }
+    },
+    {
+     "c": "よ",
+     "romaji": "yo",
+     "example": {
+      "word": "よる",
+      "reading": "yoru",
+      "meaning": "night"
+     }
+    },
+    {
+     "c": "ら",
+     "romaji": "ra",
+     "example": {
+      "word": "らっぱ",
+      "reading": "rappa",
+      "meaning": "trumpet"
+     }
+    },
+    {
+     "c": "り",
+     "romaji": "ri",
+     "example": {
+      "word": "りんご",
+      "reading": "ringo",
+      "meaning": "apple"
+     }
+    },
+    {
+     "c": "る",
+     "romaji": "ru",
+     "example": {
+      "word": "るす",
+      "reading": "rusu",
+      "meaning": "away from home"
+     }
+    },
+    {
+     "c": "れ",
+     "romaji": "re",
+     "example": {
+      "word": "れきし",
+      "reading": "rekishi",
+      "meaning": "history"
+     }
+    },
+    {
+     "c": "ろ",
+     "romaji": "ro",
+     "example": {
+      "word": "ろうそく",
+      "reading": "rousoku",
+      "meaning": "candle"
+     }
+    },
+    {
+     "c": "わ",
+     "romaji": "wa",
+     "example": {
+      "word": "わたし",
+      "reading": "watashi",
+      "meaning": "I, me"
+     }
+    },
+    {
+     "c": "を",
+     "romaji": "wo",
+     "example": {
+      "word": "みずをのむ",
+      "reading": "mizu o nomu",
+      "meaning": "to drink water"
+     }
+    },
+    {
+     "c": "ん",
+     "romaji": "n",
+     "example": {
+      "word": "ほん",
+      "reading": "hon",
+      "meaning": "book"
+     }
+    },
+    {
+     "c": "が",
+     "romaji": "ga"
+    },
+    {
+     "c": "ぎ",
+     "romaji": "gi"
+    },
+    {
+     "c": "ぐ",
+     "romaji": "gu"
+    },
+    {
+     "c": "げ",
+     "romaji": "ge"
+    },
+    {
+     "c": "ご",
+     "romaji": "go"
+    },
+    {
+     "c": "ざ",
+     "romaji": "za"
+    },
+    {
+     "c": "じ",
+     "romaji": "ji"
+    },
+    {
+     "c": "ず",
+     "romaji": "zu"
+    },
+    {
+     "c": "ぜ",
+     "romaji": "ze"
+    },
+    {
+     "c": "ぞ",
+     "romaji": "zo"
+    },
+    {
+     "c": "だ",
+     "romaji": "da"
+    },
+    {
+     "c": "ぢ",
+     "romaji": "ji"
+    },
+    {
+     "c": "づ",
+     "romaji": "zu"
+    },
+    {
+     "c": "で",
+     "romaji": "de"
+    },
+    {
+     "c": "ど",
+     "romaji": "do"
+    },
+    {
+     "c": "ば",
+     "romaji": "ba"
+    },
+    {
+     "c": "び",
+     "romaji": "bi"
+    },
+    {
+     "c": "ぶ",
+     "romaji": "bu"
+    },
+    {
+     "c": "べ",
+     "romaji": "be"
+    },
+    {
+     "c": "ぼ",
+     "romaji": "bo"
+    },
+    {
+     "c": "ぱ",
+     "romaji": "pa"
+    },
+    {
+     "c": "ぴ",
+     "romaji": "pi"
+    },
+    {
+     "c": "ぷ",
+     "romaji": "pu"
+    },
+    {
+     "c": "ぺ",
+     "romaji": "pe"
+    },
+    {
+     "c": "ぽ",
+     "romaji": "po"
+    }
+   ]
+  },
+  "katakana": {
+   "name": "カタカナ",
+   "title": "Katakana",
+   "chars": [
+    {
+     "c": "ア",
+     "romaji": "a",
+     "example": {
+      "word": "アイス",
+      "reading": "aisu",
+      "meaning": "ice cream"
+     }
+    },
+    {
+     "c": "イ",
+     "romaji": "i",
+     "example": {
+      "word": "インク",
+      "reading": "inku",
+      "meaning": "ink"
+     }
+    },
+    {
+     "c": "ウ",
+     "romaji": "u",
+     "example": {
+      "word": "ウイルス",
+      "reading": "uirusu",
+      "meaning": "virus"
+     }
+    },
+    {
+     "c": "エ",
+     "romaji": "e",
+     "example": {
+      "word": "エレベーター",
+      "reading": "erebeetaa",
+      "meaning": "elevator"
+     }
+    },
+    {
+     "c": "オ",
+     "romaji": "o",
+     "example": {
+      "word": "オレンジ",
+      "reading": "orenji",
+      "meaning": "orange"
+     }
+    },
+    {
+     "c": "カ",
+     "romaji": "ka",
+     "example": {
+      "word": "カメラ",
+      "reading": "kamera",
+      "meaning": "camera"
+     }
+    },
+    {
+     "c": "キ",
+     "romaji": "ki",
+     "example": {
+      "word": "キウイ",
+      "reading": "kiui",
+      "meaning": "kiwi"
+     }
+    },
+    {
+     "c": "ク",
+     "romaji": "ku",
+     "example": {
+      "word": "クッキー",
+      "reading": "kukkii",
+      "meaning": "cookie"
+     }
+    },
+    {
+     "c": "ケ",
+     "romaji": "ke",
+     "example": {
+      "word": "ケーキ",
+      "reading": "keeki",
+      "meaning": "cake"
+     }
+    },
+    {
+     "c": "コ",
+     "romaji": "ko",
+     "example": {
+      "word": "コーヒー",
+      "reading": "koohii",
+      "meaning": "coffee"
+     }
+    },
+    {
+     "c": "サ",
+     "romaji": "sa",
+     "example": {
+      "word": "サラダ",
+      "reading": "sarada",
+      "meaning": "salad"
+     }
+    },
+    {
+     "c": "シ",
+     "romaji": "shi",
+     "example": {
+      "word": "シャツ",
+      "reading": "shatsu",
+      "meaning": "shirt"
+     }
+    },
+    {
+     "c": "ス",
+     "romaji": "su",
+     "example": {
+      "word": "スプーン",
+      "reading": "supuun",
+      "meaning": "spoon"
+     }
+    },
+    {
+     "c": "セ",
+     "romaji": "se",
+     "example": {
+      "word": "セーター",
+      "reading": "seetaa",
+      "meaning": "sweater"
+     }
+    },
+    {
+     "c": "ソ",
+     "romaji": "so",
+     "example": {
+      "word": "ソファ",
+      "reading": "sofa",
+      "meaning": "sofa"
+     }
+    },
+    {
+     "c": "タ",
+     "romaji": "ta",
+     "example": {
+      "word": "タクシー",
+      "reading": "takushii",
+      "meaning": "taxi"
+     }
+    },
+    {
+     "c": "チ",
+     "romaji": "chi",
+     "example": {
+      "word": "チーズ",
+      "reading": "chiizu",
+      "meaning": "cheese"
+     }
+    },
+    {
+     "c": "ツ",
+     "romaji": "tsu",
+     "example": {
+      "word": "ツアー",
+      "reading": "tsuaa",
+      "meaning": "tour"
+     }
+    },
+    {
+     "c": "テ",
+     "romaji": "te",
+     "example": {
+      "word": "テレビ",
+      "reading": "terebi",
+      "meaning": "TV"
+     }
+    },
+    {
+     "c": "ト",
+     "romaji": "to",
+     "example": {
+      "word": "トマト",
+      "reading": "tomato",
+      "meaning": "tomato"
+     }
+    },
+    {
+     "c": "ナ",
+     "romaji": "na",
+     "example": {
+      "word": "ナイフ",
+      "reading": "naifu",
+      "meaning": "knife"
+     }
+    },
+    {
+     "c": "ニ",
+     "romaji": "ni",
+     "example": {
+      "word": "ニュース",
+      "reading": "nyuusu",
+      "meaning": "news"
+     }
+    },
+    {
+     "c": "ヌ",
+     "romaji": "nu",
+     "example": {
+      "word": "ヌードル",
+      "reading": "nuudoru",
+      "meaning": "noodles"
+     }
+    },
+    {
+     "c": "ネ",
+     "romaji": "ne",
+     "example": {
+      "word": "ネクタイ",
+      "reading": "nekutai",
+      "meaning": "necktie"
+     }
+    },
+    {
+     "c": "ノ",
+     "romaji": "no",
+     "example": {
+      "word": "ノート",
+      "reading": "nooto",
+      "meaning": "notebook"
+     }
+    },
+    {
+     "c": "ハ",
+     "romaji": "ha",
+     "example": {
+      "word": "ハンバーガー",
+      "reading": "hanbaagaa",
+      "meaning": "hamburger"
+     }
+    },
+    {
+     "c": "ヒ",
+     "romaji": "hi",
+     "example": {
+      "word": "ヒーター",
+      "reading": "hiitaa",
+      "meaning": "heater"
+     }
+    },
+    {
+     "c": "フ",
+     "romaji": "fu",
+     "example": {
+      "word": "フォーク",
+      "reading": "fooku",
+      "meaning": "fork"
+     }
+    },
+    {
+     "c": "ヘ",
+     "romaji": "he",
+     "example": {
+      "word": "ヘリコプター",
+      "reading": "herikoputaa",
+      "meaning": "helicopter"
+     }
+    },
+    {
+     "c": "ホ",
+     "romaji": "ho",
+     "example": {
+      "word": "ホテル",
+      "reading": "hoteru",
+      "meaning": "hotel"
+     }
+    },
+    {
+     "c": "マ",
+     "romaji": "ma",
+     "example": {
+      "word": "マスク",
+      "reading": "masuku",
+      "meaning": "face mask"
+     }
+    },
+    {
+     "c": "ミ",
+     "romaji": "mi",
+     "example": {
+      "word": "ミルク",
+      "reading": "miruku",
+      "meaning": "milk"
+     }
+    },
+    {
+     "c": "ム",
+     "romaji": "mu",
+     "example": {
+      "word": "ムース",
+      "reading": "muusu",
+      "meaning": "mousse"
+     }
+    },
+    {
+     "c": "メ",
+     "romaji": "me",
+     "example": {
+      "word": "メロン",
+      "reading": "meron",
+      "meaning": "melon"
+     }
+    },
+    {
+     "c": "モ",
+     "romaji": "mo",
+     "example": {
+      "word": "モデル",
+      "reading": "moderu",
+      "meaning": "model"
+     }
+    },
+    {
+     "c": "ヤ",
+     "romaji": "ya",
+     "example": {
+      "word": "タイヤ",
+      "reading": "taiya",
+      "meaning": "tire"
+     }
+    },
+    {
+     "c": "ユ",
+     "romaji": "yu",
+     "example": {
+      "word": "ユニフォーム",
+      "reading": "yunifoomu",
+      "meaning": "uniform"
+     }
+    },
+    {
+     "c": "ヨ",
+     "romaji": "yo",
+     "example": {
+      "word": "ヨーグルト",
+      "reading": "yooguruto",
+      "meaning": "yogurt"
+     }
+    },
+    {
+     "c": "ラ",
+     "romaji": "ra",
+     "example": {
+      "word": "ラジオ",
+      "reading": "rajio",
+      "meaning": "radio"
+     }
+    },
+    {
+     "c": "リ",
+     "romaji": "ri",
+     "example": {
+      "word": "リボン",
+      "reading": "ribon",
+      "meaning": "ribbon"
+     }
+    },
+    {
+     "c": "ル",
+     "romaji": "ru",
+     "example": {
+      "word": "ルール",
+      "reading": "ruuru",
+      "meaning": "rule"
+     }
+    },
+    {
+     "c": "レ",
+     "romaji": "re",
+     "example": {
+      "word": "レモン",
+      "reading": "remon",
+      "meaning": "lemon"
+     }
+    },
+    {
+     "c": "ロ",
+     "romaji": "ro",
+     "example": {
+      "word": "ロボット",
+      "reading": "robotto",
+      "meaning": "robot"
+     }
+    },
+    {
+     "c": "ワ",
+     "romaji": "wa",
+     "example": {
+      "word": "ワッフル",
+      "reading": "waffuru",
+      "meaning": "waffle"
+     }
+    },
+    {
+     "c": "ヲ",
+     "romaji": "wo"
+    },
+    {
+     "c": "ン",
+     "romaji": "n",
+     "example": {
+      "word": "パン",
+      "reading": "pan",
+      "meaning": "bread"
+     }
+    },
+    {
+     "c": "ガ",
+     "romaji": "ga"
+    },
+    {
+     "c": "ギ",
+     "romaji": "gi"
+    },
+    {
+     "c": "グ",
+     "romaji": "gu"
+    },
+    {
+     "c": "ゲ",
+     "romaji": "ge"
+    },
+    {
+     "c": "ゴ",
+     "romaji": "go"
+    },
+    {
+     "c": "ザ",
+     "romaji": "za"
+    },
+    {
+     "c": "ジ",
+     "romaji": "ji"
+    },
+    {
+     "c": "ズ",
+     "romaji": "zu"
+    },
+    {
+     "c": "ゼ",
+     "romaji": "ze"
+    },
+    {
+     "c": "ゾ",
+     "romaji": "zo"
+    },
+    {
+     "c": "ダ",
+     "romaji": "da"
+    },
+    {
+     "c": "ヂ",
+     "romaji": "ji"
+    },
+    {
+     "c": "ヅ",
+     "romaji": "zu"
+    },
+    {
+     "c": "デ",
+     "romaji": "de"
+    },
+    {
+     "c": "ド",
+     "romaji": "do"
+    },
+    {
+     "c": "バ",
+     "romaji": "ba"
+    },
+    {
+     "c": "ビ",
+     "romaji": "bi"
+    },
+    {
+     "c": "ブ",
+     "romaji": "bu"
+    },
+    {
+     "c": "ベ",
+     "romaji": "be"
+    },
+    {
+     "c": "ボ",
+     "romaji": "bo"
+    },
+    {
+     "c": "パ",
+     "romaji": "pa"
+    },
+    {
+     "c": "ピ",
+     "romaji": "pi"
+    },
+    {
+     "c": "プ",
+     "romaji": "pu"
+    },
+    {
+     "c": "ペ",
+     "romaji": "pe"
+    },
+    {
+     "c": "ポ",
+     "romaji": "po"
+    }
+   ]
+  },
+  "kanji": {
+   "name": "漢字",
+   "title": "Kanji",
+   "chars": [
+    {
+     "c": "一",
+     "on": "イチ",
+     "kun": "ひと(つ)",
+     "meaning": "one",
+     "example": {
+      "word": "一つ",
+      "reading": "ひとつ",
+      "meaning": "one thing",
+      "say": "ひとつ"
+     },
+     "say": "ひとつ"
+    },
+    {
+     "c": "右",
+     "on": "ウ・ユウ",
+     "kun": "みぎ",
+     "meaning": "right",
+     "example": {
+      "word": "右手",
+      "reading": "みぎて",
+      "meaning": "right hand",
+      "say": "みぎて"
+     },
+     "say": "みぎ"
+    },
+    {
+     "c": "雨",
+     "on": "ウ",
+     "kun": "あめ",
+     "meaning": "rain",
+     "example": {
+      "word": "大雨",
+      "reading": "おおあめ",
+      "meaning": "heavy rain",
+      "say": "おおあめ"
+     },
+     "say": "あめ"
+    },
+    {
+     "c": "円",
+     "on": "エン",
+     "kun": "まる(い)",
+     "meaning": "yen / circle",
+     "example": {
+      "word": "百円",
+      "reading": "ひゃくえん",
+      "meaning": "100 yen",
+      "say": "ひゃくえん"
+     },
+     "say": "まるい"
+    },
+    {
+     "c": "王",
+     "on": "オウ",
+     "kun": "",
+     "meaning": "king",
+     "example": {
+      "word": "王様",
+      "reading": "おうさま",
+      "meaning": "the king",
+      "say": "おうさま"
+     },
+     "say": "オウ"
+    },
+    {
+     "c": "音",
+     "on": "オン",
+     "kun": "おと",
+     "meaning": "sound",
+     "example": {
+      "word": "音楽",
+      "reading": "おんがく",
+      "meaning": "music",
+      "say": "おんがく"
+     },
+     "say": "おと"
+    },
+    {
+     "c": "下",
+     "on": "カ・ゲ",
+     "kun": "した",
+     "meaning": "below, down",
+     "example": {
+      "word": "地下",
+      "reading": "ちか",
+      "meaning": "underground",
+      "say": "ちか"
+     },
+     "say": "した"
+    },
+    {
+     "c": "火",
+     "on": "カ",
+     "kun": "ひ",
+     "meaning": "fire",
+     "example": {
+      "word": "火曜日",
+      "reading": "かようび",
+      "meaning": "Tuesday",
+      "say": "かようび"
+     },
+     "say": "ひ"
+    },
+    {
+     "c": "花",
+     "on": "カ",
+     "kun": "はな",
+     "meaning": "flower",
+     "example": {
+      "word": "花火",
+      "reading": "はなび",
+      "meaning": "fireworks",
+      "say": "はなび"
+     },
+     "say": "はな"
+    },
+    {
+     "c": "貝",
+     "on": "バイ",
+     "kun": "かい",
+     "meaning": "shellfish",
+     "example": {
+      "word": "貝がら",
+      "reading": "かいがら",
+      "meaning": "seashell",
+      "say": "かいがら"
+     },
+     "say": "かい"
+    },
+    {
+     "c": "学",
+     "on": "ガク",
+     "kun": "まな(ぶ)",
+     "meaning": "study",
+     "example": {
+      "word": "学校",
+      "reading": "がっこう",
+      "meaning": "school",
+      "say": "がっこう"
+     },
+     "say": "まなぶ"
+    },
+    {
+     "c": "気",
+     "on": "キ",
+     "kun": "",
+     "meaning": "spirit, energy",
+     "example": {
+      "word": "天気",
+      "reading": "てんき",
+      "meaning": "weather",
+      "say": "てんき"
+     },
+     "say": "キ"
+    },
+    {
+     "c": "九",
+     "on": "キュウ・ク",
+     "kun": "ここの(つ)",
+     "meaning": "nine",
+     "example": {
+      "word": "九月",
+      "reading": "くがつ",
+      "meaning": "September",
+      "say": "くがつ"
+     },
+     "say": "ここのつ"
+    },
+    {
+     "c": "休",
+     "on": "キュウ",
+     "kun": "やす(む)",
+     "meaning": "rest",
+     "example": {
+      "word": "休日",
+      "reading": "きゅうじつ",
+      "meaning": "day off",
+      "say": "きゅうじつ"
+     },
+     "say": "やすむ"
+    },
+    {
+     "c": "玉",
+     "on": "ギョク",
+     "kun": "たま",
+     "meaning": "ball, jewel",
+     "example": {
+      "word": "目玉",
+      "reading": "めだま",
+      "meaning": "eyeball",
+      "say": "めだま"
+     },
+     "say": "たま"
+    },
+    {
+     "c": "金",
+     "on": "キン",
+     "kun": "かね",
+     "meaning": "gold, money",
+     "example": {
+      "word": "金曜日",
+      "reading": "きんようび",
+      "meaning": "Friday",
+      "say": "きんようび"
+     },
+     "say": "かね"
+    },
+    {
+     "c": "空",
+     "on": "クウ",
+     "kun": "そら",
+     "meaning": "sky",
+     "example": {
+      "word": "空気",
+      "reading": "くうき",
+      "meaning": "air",
+      "say": "くうき"
+     },
+     "say": "そら"
+    },
+    {
+     "c": "月",
+     "on": "ゲツ・ガツ",
+     "kun": "つき",
+     "meaning": "moon, month",
+     "example": {
+      "word": "月曜日",
+      "reading": "げつようび",
+      "meaning": "Monday",
+      "say": "げつようび"
+     },
+     "say": "つき"
+    },
+    {
+     "c": "犬",
+     "on": "ケン",
+     "kun": "いぬ",
+     "meaning": "dog",
+     "example": {
+      "word": "子犬",
+      "reading": "こいぬ",
+      "meaning": "puppy",
+      "say": "こいぬ"
+     },
+     "say": "いぬ"
+    },
+    {
+     "c": "見",
+     "on": "ケン",
+     "kun": "み(る)",
+     "meaning": "see",
+     "example": {
+      "word": "見学",
+      "reading": "けんがく",
+      "meaning": "field trip",
+      "say": "けんがく"
+     },
+     "say": "みる"
+    },
+    {
+     "c": "五",
+     "on": "ゴ",
+     "kun": "いつ(つ)",
+     "meaning": "five",
+     "example": {
+      "word": "五月",
+      "reading": "ごがつ",
+      "meaning": "May",
+      "say": "ごがつ"
+     },
+     "say": "いつつ"
+    },
+    {
+     "c": "口",
+     "on": "コウ",
+     "kun": "くち",
+     "meaning": "mouth",
+     "example": {
+      "word": "出口",
+      "reading": "でぐち",
+      "meaning": "exit",
+      "say": "でぐち"
+     },
+     "say": "くち"
+    },
+    {
+     "c": "校",
+     "on": "コウ",
+     "kun": "",
+     "meaning": "school",
+     "example": {
+      "word": "校長",
+      "reading": "こうちょう",
+      "meaning": "principal",
+      "say": "こうちょう"
+     },
+     "say": "コウ"
+    },
+    {
+     "c": "左",
+     "on": "サ",
+     "kun": "ひだり",
+     "meaning": "left",
+     "example": {
+      "word": "左手",
+      "reading": "ひだりて",
+      "meaning": "left hand",
+      "say": "ひだりて"
+     },
+     "say": "ひだり"
+    },
+    {
+     "c": "三",
+     "on": "サン",
+     "kun": "みっ(つ)",
+     "meaning": "three",
+     "example": {
+      "word": "三月",
+      "reading": "さんがつ",
+      "meaning": "March",
+      "say": "さんがつ"
+     },
+     "say": "みっつ"
+    },
+    {
+     "c": "山",
+     "on": "サン",
+     "kun": "やま",
+     "meaning": "mountain",
+     "example": {
+      "word": "富士山",
+      "reading": "ふじさん",
+      "meaning": "Mount Fuji",
+      "say": "ふじさん"
+     },
+     "say": "やま"
+    },
+    {
+     "c": "子",
+     "on": "シ",
+     "kun": "こ",
+     "meaning": "child",
+     "example": {
+      "word": "子ども",
+      "reading": "こども",
+      "meaning": "child",
+      "say": "こども"
+     },
+     "say": "こ"
+    },
+    {
+     "c": "四",
+     "on": "シ",
+     "kun": "よん",
+     "meaning": "four",
+     "example": {
+      "word": "四月",
+      "reading": "しがつ",
+      "meaning": "April",
+      "say": "しがつ"
+     },
+     "say": "よん"
+    },
+    {
+     "c": "糸",
+     "on": "シ",
+     "kun": "いと",
+     "meaning": "thread",
+     "example": {
+      "word": "毛糸",
+      "reading": "けいと",
+      "meaning": "knitting yarn",
+      "say": "けいと"
+     },
+     "say": "いと"
+    },
+    {
+     "c": "字",
+     "on": "ジ",
+     "kun": "あざ",
+     "meaning": "letter, character",
+     "example": {
+      "word": "漢字",
+      "reading": "かんじ",
+      "meaning": "kanji",
+      "say": "かんじ"
+     },
+     "say": "あざ"
+    },
+    {
+     "c": "耳",
+     "on": "ジ",
+     "kun": "みみ",
+     "meaning": "ear",
+     "example": {
+      "word": "耳たぶ",
+      "reading": "みみたぶ",
+      "meaning": "earlobe",
+      "say": "みみたぶ"
+     },
+     "say": "みみ"
+    },
+    {
+     "c": "七",
+     "on": "シチ",
+     "kun": "なな(つ)",
+     "meaning": "seven",
+     "example": {
+      "word": "七月",
+      "reading": "しちがつ",
+      "meaning": "July",
+      "say": "しちがつ"
+     },
+     "say": "ななつ"
+    },
+    {
+     "c": "車",
+     "on": "シャ",
+     "kun": "くるま",
+     "meaning": "car",
+     "example": {
+      "word": "電車",
+      "reading": "でんしゃ",
+      "meaning": "train",
+      "say": "でんしゃ"
+     },
+     "say": "くるま"
+    },
+    {
+     "c": "手",
+     "on": "シュ",
+     "kun": "て",
+     "meaning": "hand",
+     "example": {
+      "word": "上手",
+      "reading": "じょうず",
+      "meaning": "skillful",
+      "say": "じょうず"
+     },
+     "say": "て"
+    },
+    {
+     "c": "十",
+     "on": "ジュウ",
+     "kun": "とお",
+     "meaning": "ten",
+     "example": {
+      "word": "十月",
+      "reading": "じゅうがつ",
+      "meaning": "October",
+      "say": "じゅうがつ"
+     },
+     "say": "とお"
+    },
+    {
+     "c": "出",
+     "on": "シュツ",
+     "kun": "で(る)",
+     "meaning": "go out",
+     "example": {
+      "word": "出す",
+      "reading": "だす",
+      "meaning": "to take out",
+      "say": "だす"
+     },
+     "say": "でる"
+    },
+    {
+     "c": "女",
+     "on": "ジョ",
+     "kun": "おんな",
+     "meaning": "woman",
+     "example": {
+      "word": "女の子",
+      "reading": "おんなのこ",
+      "meaning": "girl",
+      "say": "おんなのこ"
+     },
+     "say": "おんな"
+    },
+    {
+     "c": "小",
+     "on": "ショウ",
+     "kun": "ちい(さい)",
+     "meaning": "small",
+     "example": {
+      "word": "小学校",
+      "reading": "しょうがっこう",
+      "meaning": "elementary school",
+      "say": "しょうがっこう"
+     },
+     "say": "ちいさい"
+    },
+    {
+     "c": "上",
+     "on": "ジョウ",
+     "kun": "うえ",
+     "meaning": "above, up",
+     "example": {
+      "word": "屋上",
+      "reading": "おくじょう",
+      "meaning": "rooftop",
+      "say": "おくじょう"
+     },
+     "say": "うえ"
+    },
+    {
+     "c": "森",
+     "on": "シン",
+     "kun": "もり",
+     "meaning": "forest",
+     "example": {
+      "word": "森林",
+      "reading": "しんりん",
+      "meaning": "woods",
+      "say": "しんりん"
+     },
+     "say": "もり"
+    },
+    {
+     "c": "人",
+     "on": "ジン・ニン",
+     "kun": "ひと",
+     "meaning": "person",
+     "example": {
+      "word": "日本人",
+      "reading": "にほんじん",
+      "meaning": "Japanese person",
+      "say": "にほんじん"
+     },
+     "say": "ひと"
+    },
+    {
+     "c": "水",
+     "on": "スイ",
+     "kun": "みず",
+     "meaning": "water",
+     "example": {
+      "word": "水曜日",
+      "reading": "すいようび",
+      "meaning": "Wednesday",
+      "say": "すいようび"
+     },
+     "say": "みず"
+    },
+    {
+     "c": "正",
+     "on": "セイ",
+     "kun": "ただ(しい)",
+     "meaning": "correct",
+     "example": {
+      "word": "正月",
+      "reading": "しょうがつ",
+      "meaning": "New Year",
+      "say": "しょうがつ"
+     },
+     "say": "ただしい"
+    },
+    {
+     "c": "生",
+     "on": "セイ",
+     "kun": "い(きる)",
+     "meaning": "life, birth",
+     "example": {
+      "word": "先生",
+      "reading": "せんせい",
+      "meaning": "teacher",
+      "say": "せんせい"
+     },
+     "say": "いきる"
+    },
+    {
+     "c": "青",
+     "on": "セイ",
+     "kun": "あお",
+     "meaning": "blue",
+     "example": {
+      "word": "青空",
+      "reading": "あおぞら",
+      "meaning": "blue sky",
+      "say": "あおぞら"
+     },
+     "say": "あお"
+    },
+    {
+     "c": "夕",
+     "on": "セキ",
+     "kun": "ゆう",
+     "meaning": "evening",
+     "example": {
+      "word": "夕方",
+      "reading": "ゆうがた",
+      "meaning": "early evening",
+      "say": "ゆうがた"
+     },
+     "say": "ゆう"
+    },
+    {
+     "c": "石",
+     "on": "セキ",
+     "kun": "いし",
+     "meaning": "stone",
+     "example": {
+      "word": "小石",
+      "reading": "こいし",
+      "meaning": "pebble",
+      "say": "こいし"
+     },
+     "say": "いし"
+    },
+    {
+     "c": "赤",
+     "on": "セキ",
+     "kun": "あか",
+     "meaning": "red",
+     "example": {
+      "word": "赤ちゃん",
+      "reading": "あかちゃん",
+      "meaning": "baby",
+      "say": "あかちゃん"
+     },
+     "say": "あか"
+    },
+    {
+     "c": "千",
+     "on": "セン",
+     "kun": "ち",
+     "meaning": "thousand",
+     "example": {
+      "word": "千円",
+      "reading": "せんえん",
+      "meaning": "1,000 yen",
+      "say": "せんえん"
+     },
+     "say": "ち"
+    },
+    {
+     "c": "川",
+     "on": "セン",
+     "kun": "かわ",
+     "meaning": "river",
+     "example": {
+      "word": "小川",
+      "reading": "おがわ",
+      "meaning": "stream",
+      "say": "おがわ"
+     },
+     "say": "かわ"
+    },
+    {
+     "c": "先",
+     "on": "セン",
+     "kun": "さき",
+     "meaning": "ahead, previous",
+     "example": {
+      "word": "先週",
+      "reading": "せんしゅう",
+      "meaning": "last week",
+      "say": "せんしゅう"
+     },
+     "say": "さき"
+    },
+    {
+     "c": "早",
+     "on": "ソウ",
+     "kun": "はや(い)",
+     "meaning": "early",
+     "example": {
+      "word": "早口",
+      "reading": "はやくち",
+      "meaning": "fast talking",
+      "say": "はやくち"
+     },
+     "say": "はやい"
+    },
+    {
+     "c": "草",
+     "on": "ソウ",
+     "kun": "くさ",
+     "meaning": "grass",
+     "example": {
+      "word": "草原",
+      "reading": "そうげん",
+      "meaning": "meadow",
+      "say": "そうげん"
+     },
+     "say": "くさ"
+    },
+    {
+     "c": "足",
+     "on": "ソク",
+     "kun": "あし",
+     "meaning": "foot, leg",
+     "example": {
+      "word": "足音",
+      "reading": "あしおと",
+      "meaning": "footsteps",
+      "say": "あしおと"
+     },
+     "say": "あし"
+    },
+    {
+     "c": "村",
+     "on": "ソン",
+     "kun": "むら",
+     "meaning": "village",
+     "example": {
+      "word": "村人",
+      "reading": "むらびと",
+      "meaning": "villager",
+      "say": "むらびと"
+     },
+     "say": "むら"
+    },
+    {
+     "c": "大",
+     "on": "ダイ・タイ",
+     "kun": "おお(きい)",
+     "meaning": "big",
+     "example": {
+      "word": "大人",
+      "reading": "おとな",
+      "meaning": "adult",
+      "say": "おとな"
+     },
+     "say": "おおきい"
+    },
+    {
+     "c": "男",
+     "on": "ダン",
+     "kun": "おとこ",
+     "meaning": "man",
+     "example": {
+      "word": "男の子",
+      "reading": "おとこのこ",
+      "meaning": "boy",
+      "say": "おとこのこ"
+     },
+     "say": "おとこ"
+    },
+    {
+     "c": "竹",
+     "on": "チク",
+     "kun": "たけ",
+     "meaning": "bamboo",
+     "example": {
+      "word": "竹林",
+      "reading": "ちくりん",
+      "meaning": "bamboo grove",
+      "say": "ちくりん"
+     },
+     "say": "たけ"
+    },
+    {
+     "c": "中",
+     "on": "チュウ",
+     "kun": "なか",
+     "meaning": "middle, inside",
+     "example": {
+      "word": "中学校",
+      "reading": "ちゅうがっこう",
+      "meaning": "middle school",
+      "say": "ちゅうがっこう"
+     },
+     "say": "なか"
+    },
+    {
+     "c": "虫",
+     "on": "チュウ",
+     "kun": "むし",
+     "meaning": "insect",
+     "example": {
+      "word": "虫歯",
+      "reading": "むしば",
+      "meaning": "tooth decay",
+      "say": "むしば"
+     },
+     "say": "むし"
+    },
+    {
+     "c": "町",
+     "on": "チョウ",
+     "kun": "まち",
+     "meaning": "town",
+     "example": {
+      "word": "町長",
+      "reading": "ちょうちょう",
+      "meaning": "town mayor",
+      "say": "ちょうちょう"
+     },
+     "say": "まち"
+    },
+    {
+     "c": "天",
+     "on": "テン",
+     "kun": "あま",
+     "meaning": "heaven, sky",
+     "example": {
+      "word": "天気",
+      "reading": "てんき",
+      "meaning": "weather",
+      "say": "てんき"
+     },
+     "say": "あま"
+    },
+    {
+     "c": "田",
+     "on": "デン",
+     "kun": "た",
+     "meaning": "rice field",
+     "example": {
+      "word": "田んぼ",
+      "reading": "たんぼ",
+      "meaning": "rice paddy",
+      "say": "たんぼ"
+     },
+     "say": "た"
+    },
+    {
+     "c": "土",
+     "on": "ド",
+     "kun": "つち",
+     "meaning": "soil, earth",
+     "example": {
+      "word": "土曜日",
+      "reading": "どようび",
+      "meaning": "Saturday",
+      "say": "どようび"
+     },
+     "say": "つち"
+    },
+    {
+     "c": "二",
+     "on": "ニ",
+     "kun": "ふた(つ)",
+     "meaning": "two",
+     "example": {
+      "word": "二月",
+      "reading": "にがつ",
+      "meaning": "February",
+      "say": "にがつ"
+     },
+     "say": "ふたつ"
+    },
+    {
+     "c": "日",
+     "on": "ニチ",
+     "kun": "ひ",
+     "meaning": "day, sun",
+     "example": {
+      "word": "日本",
+      "reading": "にほん",
+      "meaning": "Japan",
+      "say": "にほん"
+     },
+     "say": "ひ"
+    },
+    {
+     "c": "入",
+     "on": "ニュウ",
+     "kun": "はい(る)",
+     "meaning": "enter",
+     "example": {
+      "word": "入口",
+      "reading": "いりぐち",
+      "meaning": "entrance",
+      "say": "いりぐち"
+     },
+     "say": "はいる"
+    },
+    {
+     "c": "年",
+     "on": "ネン",
+     "kun": "とし",
+     "meaning": "year",
+     "example": {
+      "word": "今年",
+      "reading": "ことし",
+      "meaning": "this year",
+      "say": "ことし"
+     },
+     "say": "とし"
+    },
+    {
+     "c": "白",
+     "on": "ハク",
+     "kun": "しろ",
+     "meaning": "white",
+     "example": {
+      "word": "白鳥",
+      "reading": "はくちょう",
+      "meaning": "swan",
+      "say": "はくちょう"
+     },
+     "say": "しろ"
+    },
+    {
+     "c": "八",
+     "on": "ハチ",
+     "kun": "やっ(つ)",
+     "meaning": "eight",
+     "example": {
+      "word": "八月",
+      "reading": "はちがつ",
+      "meaning": "August",
+      "say": "はちがつ"
+     },
+     "say": "やっつ"
+    },
+    {
+     "c": "百",
+     "on": "ヒャク",
+     "kun": "",
+     "meaning": "hundred",
+     "example": {
+      "word": "百円",
+      "reading": "ひゃくえん",
+      "meaning": "100 yen",
+      "say": "ひゃくえん"
+     },
+     "say": "ヒャク"
+    },
+    {
+     "c": "文",
+     "on": "ブン",
+     "kun": "ふみ",
+     "meaning": "writing, sentence",
+     "example": {
+      "word": "作文",
+      "reading": "さくぶん",
+      "meaning": "essay",
+      "say": "さくぶん"
+     },
+     "say": "ふみ"
+    },
+    {
+     "c": "木",
+     "on": "モク",
+     "kun": "き",
+     "meaning": "tree",
+     "example": {
+      "word": "木曜日",
+      "reading": "もくようび",
+      "meaning": "Thursday",
+      "say": "もくようび"
+     },
+     "say": "き"
+    },
+    {
+     "c": "本",
+     "on": "ホン",
+     "kun": "もと",
+     "meaning": "book, origin",
+     "example": {
+      "word": "本屋",
+      "reading": "ほんや",
+      "meaning": "bookstore",
+      "say": "ほんや"
+     },
+     "say": "もと"
+    },
+    {
+     "c": "名",
+     "on": "メイ",
+     "kun": "な",
+     "meaning": "name",
+     "example": {
+      "word": "名前",
+      "reading": "なまえ",
+      "meaning": "name",
+      "say": "なまえ"
+     },
+     "say": "な"
+    },
+    {
+     "c": "目",
+     "on": "モク",
+     "kun": "め",
+     "meaning": "eye",
+     "example": {
+      "word": "目次",
+      "reading": "もくじ",
+      "meaning": "table of contents",
+      "say": "もくじ"
+     },
+     "say": "め"
+    },
+    {
+     "c": "立",
+     "on": "リツ",
+     "kun": "た(つ)",
+     "meaning": "stand",
+     "example": {
+      "word": "立派",
+      "reading": "りっぱ",
+      "meaning": "splendid",
+      "say": "りっぱ"
+     },
+     "say": "たつ"
+    },
+    {
+     "c": "力",
+     "on": "リョク",
+     "kun": "ちから",
+     "meaning": "power",
+     "example": {
+      "word": "力持ち",
+      "reading": "ちからもち",
+      "meaning": "strong person",
+      "say": "ちからもち"
+     },
+     "say": "ちから"
+    },
+    {
+     "c": "林",
+     "on": "リン",
+     "kun": "はやし",
+     "meaning": "grove",
+     "example": {
+      "word": "林業",
+      "reading": "りんぎょう",
+      "meaning": "forestry",
+      "say": "りんぎょう"
+     },
+     "say": "はやし"
+    },
+    {
+     "c": "六",
+     "on": "ロク",
+     "kun": "むっ(つ)",
+     "meaning": "six",
+     "example": {
+      "word": "六月",
+      "reading": "ろくがつ",
+      "meaning": "June",
+      "say": "ろくがつ"
+     },
+     "say": "むっつ"
+    }
+   ]
+  }
+ },
+ "stages": [
+  {
+   "id": "hiragana",
+   "script": "hiragana",
+   "title": "Hiragana",
+   "summary": "The foundation of written Japanese: native words, verb endings and grammar.",
+   "lessons": [
+    {
+     "id": "h1",
+     "title": "Vowels",
+     "chars": [
+      "あ",
+      "い",
+      "う",
+      "え",
+      "お"
+     ]
+    },
+    {
+     "id": "h2",
+     "title": "K row",
+     "chars": [
+      "か",
+      "き",
+      "く",
+      "け",
+      "こ"
+     ]
+    },
+    {
+     "id": "h3",
+     "title": "S row",
+     "chars": [
+      "さ",
+      "し",
+      "す",
+      "せ",
+      "そ"
+     ]
+    },
+    {
+     "id": "h4",
+     "title": "T row",
+     "chars": [
+      "た",
+      "ち",
+      "つ",
+      "て",
+      "と"
+     ]
+    },
+    {
+     "id": "h5",
+     "title": "N row",
+     "chars": [
+      "な",
+      "に",
+      "ぬ",
+      "ね",
+      "の"
+     ]
+    },
+    {
+     "id": "h6",
+     "title": "H row",
+     "chars": [
+      "は",
+      "ひ",
+      "ふ",
+      "へ",
+      "ほ"
+     ]
+    },
+    {
+     "id": "h7",
+     "title": "M row",
+     "chars": [
+      "ま",
+      "み",
+      "む",
+      "め",
+      "も"
+     ]
+    },
+    {
+     "id": "h8",
+     "title": "Y and R rows",
+     "chars": [
+      "や",
+      "ゆ",
+      "よ",
+      "ら",
+      "り",
+      "る",
+      "れ",
+      "ろ"
+     ]
+    },
+    {
+     "id": "h9",
+     "title": "W row and N",
+     "chars": [
+      "わ",
+      "を",
+      "ん"
+     ]
+    },
+    {
+     "id": "h10",
+     "title": "G and Z sounds (゛)",
+     "chars": [
+      "が",
+      "ぎ",
+      "ぐ",
+      "げ",
+      "ご",
+      "ざ",
+      "じ",
+      "ず",
+      "ぜ",
+      "ぞ"
+     ]
+    },
+    {
+     "id": "h11",
+     "title": "D and B sounds (゛)",
+     "chars": [
+      "だ",
+      "ぢ",
+      "づ",
+      "で",
+      "ど",
+      "ば",
+      "び",
+      "ぶ",
+      "べ",
+      "ぼ"
+     ]
+    },
+    {
+     "id": "h12",
+     "title": "P sounds (゜)",
+     "chars": [
+      "ぱ",
+      "ぴ",
+      "ぷ",
+      "ぺ",
+      "ぽ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "katakana",
+   "script": "katakana",
+   "title": "Katakana",
+   "summary": "The same sounds in sharper shapes, used for foreign words and names.",
+   "lessons": [
+    {
+     "id": "k1",
+     "title": "Vowels",
+     "chars": [
+      "ア",
+      "イ",
+      "ウ",
+      "エ",
+      "オ"
+     ]
+    },
+    {
+     "id": "k2",
+     "title": "K row",
+     "chars": [
+      "カ",
+      "キ",
+      "ク",
+      "ケ",
+      "コ"
+     ]
+    },
+    {
+     "id": "k3",
+     "title": "S row",
+     "chars": [
+      "サ",
+      "シ",
+      "ス",
+      "セ",
+      "ソ"
+     ]
+    },
+    {
+     "id": "k4",
+     "title": "T row",
+     "chars": [
+      "タ",
+      "チ",
+      "ツ",
+      "テ",
+      "ト"
+     ]
+    },
+    {
+     "id": "k5",
+     "title": "N row",
+     "chars": [
+      "ナ",
+      "ニ",
+      "ヌ",
+      "ネ",
+      "ノ"
+     ]
+    },
+    {
+     "id": "k6",
+     "title": "H row",
+     "chars": [
+      "ハ",
+      "ヒ",
+      "フ",
+      "ヘ",
+      "ホ"
+     ]
+    },
+    {
+     "id": "k7",
+     "title": "M row",
+     "chars": [
+      "マ",
+      "ミ",
+      "ム",
+      "メ",
+      "モ"
+     ]
+    },
+    {
+     "id": "k8",
+     "title": "Y and R rows",
+     "chars": [
+      "ヤ",
+      "ユ",
+      "ヨ",
+      "ラ",
+      "リ",
+      "ル",
+      "レ",
+      "ロ"
+     ]
+    },
+    {
+     "id": "k9",
+     "title": "W row and N",
+     "chars": [
+      "ワ",
+      "ヲ",
+      "ン"
+     ]
+    },
+    {
+     "id": "k10",
+     "title": "G and Z sounds (゛)",
+     "chars": [
+      "ガ",
+      "ギ",
+      "グ",
+      "ゲ",
+      "ゴ",
+      "ザ",
+      "ジ",
+      "ズ",
+      "ゼ",
+      "ゾ"
+     ]
+    },
+    {
+     "id": "k11",
+     "title": "D and B sounds (゛)",
+     "chars": [
+      "ダ",
+      "ヂ",
+      "ヅ",
+      "デ",
+      "ド",
+      "バ",
+      "ビ",
+      "ブ",
+      "ベ",
+      "ボ"
+     ]
+    },
+    {
+     "id": "k12",
+     "title": "P sounds (゜)",
+     "chars": [
+      "パ",
+      "ピ",
+      "プ",
+      "ペ",
+      "ポ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kanji",
+   "script": "kanji",
+   "title": "Kanji · Grade 1",
+   "summary": "Characters that carry meaning: the 80 kanji Japanese children learn first.",
+   "lessons": [
+    {
+     "id": "j1",
+     "title": "Numbers 1–8",
+     "chars": [
+      "一",
+      "二",
+      "三",
+      "四",
+      "五",
+      "六",
+      "七",
+      "八"
+     ]
+    },
+    {
+     "id": "j2",
+     "title": "Numbers, money and time",
+     "chars": [
+      "九",
+      "十",
+      "百",
+      "千",
+      "円",
+      "年",
+      "月",
+      "日"
+     ]
+    },
+    {
+     "id": "j3",
+     "title": "Mountains, rivers and trees",
+     "chars": [
+      "山",
+      "川",
+      "田",
+      "石",
+      "土",
+      "木",
+      "林",
+      "森"
+     ]
+    },
+    {
+     "id": "j4",
+     "title": "Sky and plants",
+     "chars": [
+      "天",
+      "空",
+      "気",
+      "雨",
+      "花",
+      "草",
+      "竹",
+      "虫"
+     ]
+    },
+    {
+     "id": "j5",
+     "title": "Elements and colours",
+     "chars": [
+      "火",
+      "水",
+      "金",
+      "玉",
+      "貝",
+      "白",
+      "青",
+      "赤"
+     ]
+    },
+    {
+     "id": "j6",
+     "title": "People",
+     "chars": [
+      "人",
+      "子",
+      "女",
+      "男",
+      "王",
+      "名",
+      "字",
+      "文"
+     ]
+    },
+    {
+     "id": "j7",
+     "title": "School and town",
+     "chars": [
+      "学",
+      "校",
+      "先",
+      "生",
+      "町",
+      "村",
+      "車",
+      "本"
+     ]
+    },
+    {
+     "id": "j8",
+     "title": "Directions and size",
+     "chars": [
+      "上",
+      "下",
+      "中",
+      "左",
+      "右",
+      "大",
+      "小",
+      "早"
+     ]
+    },
+    {
+     "id": "j9",
+     "title": "Body and things",
+     "chars": [
+      "目",
+      "耳",
+      "口",
+      "手",
+      "足",
+      "音",
+      "犬",
+      "糸"
+     ]
+    },
+    {
+     "id": "j10",
+     "title": "Actions and time",
+     "chars": [
+      "見",
+      "出",
+      "入",
+      "立",
+      "休",
+      "正",
+      "力",
+      "夕"
+     ]
+    }
+   ]
+  }
+ ]
+}
