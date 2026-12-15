@@ -1,7 +1,7 @@
 /* Service worker: keeps a complete copy of the app on the device so it works offline.
  * VERSION and FILES are written by `npm run build:sw`; do not edit them by hand. */
 'use strict';
-const VERSION = '2ab4bcdaa71d';
+const VERSION = '61665852ae32';
 const FILES = [
   './',
   'data/audio.json',

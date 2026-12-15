@@ -56,7 +56,7 @@ First run of the end-to-end tests: `npx playwright install --with-deps chromium 
 | --- | --- |
 | `npm run build:sw` | Updates the offline file list and version in `sw.js` (run after changing any app file; a unit test checks it). |
 | `npm run build:single` | `dist/japanese-writing-notebook.html`: the whole app in one file that works from disk, with no internet. |
-| `npm run build:audio` | Regenerates `data/audio.json` (needs Python, `pyopenjtalk`, `numpy`, `ffmpeg`). |
+| `npm run build:audio` | Regenerates `data/audio.json` with VOICEVOX (setup steps at the top of `tools/build_audio.py`). |
 | `python3 tools/build_strokes.py` | Regenerates `data/strokes.json` from a KanjiVG release. |
 
 ## Adding content
@@ -70,5 +70,5 @@ The unit tests check that every character has strokes, sound and a valid lesson.
 
 - Code: MIT (see [LICENSE](LICENSE)).
 - Stroke data: [KanjiVG](https://kanjivg.tagaini.net) © Ulrich Apel, CC BY-SA 3.0 (`data/strokes.json` is a derived work under the same licence).
-- Voice: generated with [Open JTalk](https://open-jtalk.sourceforge.net/) and its HTS voice (Modified BSD).
+- Voice: **VOICEVOX:冥鳴ひまり** — generated with [VOICEVOX](https://voicevox.hiroshiba.jp/); free for commercial and non-commercial use with this credit ([voice terms](https://meimeihimari.wixsite.com/himari/terms-of-use)).
 - Fonts: Klee One (Fontworks) and Nunito, SIL Open Font License 1.1.

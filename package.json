@@ -1,6 +1,6 @@
 {
   "name": "japanese-writing-notebook",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "Japanese writing and pronunciation trainer: hiragana, katakana and first-grade kanji, with stroke-by-stroke checking.",
   "license": "MIT",

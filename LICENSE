@@ -26,5 +26,6 @@ Third-party data included in this repository keeps its own licence:
 data/strokes.json  Derived from KanjiVG, Copyright (C) Ulrich Apel.
                    Creative Commons Attribution-Share Alike 3.0
                    https://creativecommons.org/licenses/by-sa/3.0/
-data/audio.json    Generated with Open JTalk and its HTS voice (Modified BSD).
+data/audio.json    Generated with VOICEVOX. Credit: "VOICEVOX:冥鳴ひまり".
+                   Used under the VOICEVOX and 冥鳴ひまり voice terms.
 fonts/*.woff2      Klee One and Nunito subsets, SIL Open Font License 1.1.

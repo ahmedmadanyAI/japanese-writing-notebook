@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.0 — 2026-12-15
+
+- New, more natural voice for every character and example word: VOICEVOX:冥鳴ひまり (soft, gentle). Free; credited in Settings → About.
+
 ## 2.0.0 — 2026-12-13
 
 Rebuilt as a complete, tested app.

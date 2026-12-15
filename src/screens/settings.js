@@ -5,7 +5,7 @@ import { h, clear, toast, confirmDialog } from '../ui/dom.js';
 import { micSupport } from '../ui/mic.js';
 import { btn } from '../ui/widgets.js';
 
-export const VERSION = '2.0.0';
+export const VERSION = '2.1.0';
 
 /** @param {import('../app.js').App} app @param {HTMLElement} view */
 export function settingsScreen(app, view) {
@@ -132,5 +132,5 @@ function help() {
 function credits() {
   return h('div', { class: 'card' }, h('h2', null, 'About'),
     h('p', { class: 'muted small' }, T.appName + ' ' + VERSION + '. Free and open source (MIT).'),
-    h('p', { class: 'muted small' }, 'Stroke data: KanjiVG by Ulrich Apel (CC BY-SA 3.0). Voice: Open JTalk with the NIT HTS voice (Modified BSD licence). Fonts: Klee One (Fontworks, SIL OFL) and Nunito (SIL OFL).'));
+    h('p', { class: 'muted small' }, 'Stroke data: KanjiVG by Ulrich Apel (CC BY-SA 3.0). Voice: VOICEVOX:冥鳴ひまり (Meimei Himari). Fonts: Klee One (Fontworks, SIL OFL) and Nunito (SIL OFL).'));
 }
